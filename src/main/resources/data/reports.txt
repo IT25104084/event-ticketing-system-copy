@@ -1,0 +1,35 @@
+# ═══════════════════════════════════════════════════════════
+#  reports.txt  —  Member 5: Reporting & Analytics
+#  Package: com.group121.ticketing_system
+#
+#  FORMAT:
+#  BOOKING|reportId|title|reportType|generatedBy|generatedAt|status|
+#          periodFrom|periodTo|notes|
+#          totalBookings|confirmedBookings|cancelledBookings|pendingBookings|topEvent
+#
+#  EVENT|reportId|title|reportType|generatedBy|generatedAt|status|
+#        periodFrom|periodTo|notes|
+#        totalEvents|activeEvents|cancelledEvents|totalTicketsSold|mostPopularEvent
+#
+#  REVENUE|reportId|title|reportType|generatedBy|generatedAt|status|
+#          periodFrom|periodTo|notes|
+#          totalRevenue|totalRefunds|netRevenue|totalTransactions|paidTransactions
+#
+#  Lines starting with # are skipped by FileUtil.
+# ═══════════════════════════════════════════════════════════
+
+BOOKING|RPT-1001-2001|August Booking Summary|BOOKING|admin@eventix.lk|2025-08-31 23:59:00|ACTIVE|2025-08-01|2025-08-31|Monthly booking overview for August 2025|320|248|42|30|Kandy Esala Perahera
+
+BOOKING|RPT-1002-2002|Q3 2025 Booking Report|BOOKING|admin@eventix.lk|2025-09-30 23:59:00|ACTIVE|2025-07-01|2025-09-30|Quarterly booking summary Q3 2025|875|680|110|85|Bathiya and Santhush Concert
+
+BOOKING|RPT-1003-2003|World Cup Match Bookings|BOOKING|admin@eventix.lk|2025-09-21 10:00:00|ARCHIVED|2025-09-01|2025-09-21|Special report for World Cup match|7200|6800|250|150|World Cup Match
+
+EVENT|RPT-2001-3001|August Event Performance|EVENT|admin@eventix.lk|2025-08-31 23:59:00|ACTIVE|2025-08-01|2025-08-31|Event performance overview August 2025|6|5|1|12480|Kandy Esala Perahera
+
+EVENT|RPT-2002-3002|Q3 2025 Event Summary|EVENT|admin@eventix.lk|2025-09-30 23:59:00|ACTIVE|2025-07-01|2025-09-30|Quarterly event performance report|6|4|2|28400|Bathiya and Santhush Concert
+
+REVENUE|RPT-3001-4001|August Revenue Report|REVENUE|admin@eventix.lk|2025-08-31 23:59:00|ACTIVE|2025-08-01|2025-08-31|Monthly revenue analytics August 2025|4850000.00|125000.00|4725000.00|320|280
+
+REVENUE|RPT-3002-4002|Q3 2025 Revenue Analytics|REVENUE|admin@eventix.lk|2025-09-30 23:59:00|ACTIVE|2025-07-01|2025-09-30|Quarterly revenue breakdown|18400000.00|450000.00|17950000.00|875|750
+
+REVENUE|RPT-3003-4003|Annual Revenue Summary 2024|REVENUE|admin@eventix.lk|2024-12-31 23:59:00|ARCHIVED|2024-01-01|2024-12-31|Full year 2024 revenue report|52000000.00|1200000.00|50800000.00|3200|2900
